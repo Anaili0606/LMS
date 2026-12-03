@@ -4,4 +4,5 @@ API_KEY = "sk-live-1234567890abcdef1234567890abcdef"  # Secreto expuesto de prue
 
 
 def ejecutar(comando):
-  subprocess.call(comando, shell=True)  # Riesgo de inyección de comandos
+  # comando debe ser una lista de argumentos, p. ej. ["ls", "-l"]
+  subprocess.run(comando, shell=False)
